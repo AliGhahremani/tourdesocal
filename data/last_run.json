@@ -4,27 +4,27 @@
       "activities_seen": 2
     },
     "jake": {
-      "activities_seen": 3
+      "activities_seen": 4
     },
     "randee": {
       "activities_seen": 4
     },
     "abe": {
-      "activities_seen": 1
+      "activities_seen": 0
     },
     "jose": {
       "activities_seen": 2
     },
     "oscar": {
-      "activities_seen": 5
+      "activities_seen": 4
     }
   },
   "notes": [],
-  "finished_utc": "2026-11-28T21:40:18Z",
-  "reads_this_run": 36,
+  "finished_utc": "2026-11-29T02:57:30Z",
+  "reads_this_run": 33,
   "window_waits": 0,
-  "rate_limit_window": "23/200",
-  "rate_limit_daily": "92/2000",
+  "rate_limit_window": "21/200",
+  "rate_limit_daily": "36/2000",
   "tokens_present": [
     "abe",
     "ali",
@@ -34,12 +34,7 @@
     "randee"
   ],
   "tokens_missing": [],
-  "changes": [
-    "Ali new 2026 best on segment 7855869: 2:07",
-    "Jose new 2026 best on segment 913750: 9:14",
-    "Oscar new 2026 best on segment 609701: 11:30",
-    "Oscar new 2026 best on segment 580930: 13:11"
-  ],
+  "changes": [],
   "backfill_complete": true,
   "daily_spent_on": null
 }
