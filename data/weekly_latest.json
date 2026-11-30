@@ -1,81 +1,51 @@
 {
-  "generated": "Nov 22, 2026",
+  "generated": "Nov 29, 2026",
   "baseline": false,
-  "blurb": "Let us see what everyone got up to. Abe held Newport Coast Climb coming into this week and does not hold it now. Oscar went 9:51. Jose drew level with Abe on Ridgeline Dr - Turtle Rock Dr Stop Sign, both of them on 4:52. Oscar, Abe and Ali all went at segments this week and all came up short of the man holding them. Randee took 42 seconds off Bluebird/Summit and set 11:22. That is a proper improvement, not a rounding error. Jake went at Laguna Canyon -LF 2 F once and came away with nothing. There is always next week.",
+  "blurb": "Here is how the week actually went. Oscar held Newport Coast Climb coming into this week and does not hold it now. Jose went 9:14. Ali drew level with Oscar on Quail Hill Sprint Climb, both of them on 2:07. Jose, Abe, Ali and Jake all went at segments this week and all came up short of the man holding them. Oscar took 25 seconds off Pacific Island North and set 9:29. That is a proper improvement, not a rounding error. Randee went at Portola KOM Climb once and came away with nothing. There is always next week.",
   "diff": {
     "baseline": false,
     "movers": [],
     "week": [
       {
         "name": "Jose",
-        "miles": 116.6684065060047,
-        "feet": 4192.91338581,
-        "rides": 3
+        "miles": 146.5218126143323,
+        "feet": 8549.86876637,
+        "rides": 5
       },
       {
         "name": "Oscar",
-        "miles": 150.82971695299415,
-        "feet": 5602.69028869149,
-        "rides": 7
+        "miles": 116.85413435536408,
+        "feet": 6879.921259815001,
+        "rides": 8
       },
       {
         "name": "Abe",
-        "miles": 124.05930615207224,
-        "feet": 3717.191601035,
-        "rides": 4
+        "miles": 28.341796408971142,
+        "feet": 2414.6981627200003,
+        "rides": 2
       },
       {
         "name": "Ali",
-        "miles": 117.80334098862619,
-        "feet": 5426.50918633,
-        "rides": 6
-      },
-      {
-        "name": "Jake",
-        "miles": 57.38052274715718,
-        "feet": 2890.419947495,
+        "miles": 103.54573043426343,
+        "feet": 6364.829396300001,
         "rides": 3
       },
       {
+        "name": "Jake",
+        "miles": 94.68305098226392,
+        "feet": 5705.380577405001,
+        "rides": 4
+      },
+      {
         "name": "Randee",
-        "miles": 134.7437838025932,
-        "feet": 8074.146981595,
-        "rides": 7
+        "miles": 153.6868438320204,
+        "feet": 9048.55643041,
+        "rides": 5
       }
     ],
     "prs": [
       {
         "name": "Jose",
-        "seg": "Torrey Pines",
-        "id": "3615418",
-        "tries": 1,
-        "leader": null,
-        "behind": null,
-        "took": true,
-        "with": [],
-        "time": "6:44",
-        "was": "10:41",
-        "gain": 237,
-        "first": false
-      },
-      {
-        "name": "Jose",
-        "seg": "Ridgeline Dr - Turtle Rock Dr Stop Sign",
-        "id": "1189771",
-        "tries": 1,
-        "leader": null,
-        "behind": null,
-        "took": true,
-        "with": [
-          "Abe"
-        ],
-        "time": "4:52",
-        "was": "4:56",
-        "gain": 4,
-        "first": false
-      },
-      {
-        "name": "Oscar",
         "seg": "Newport Coast Climb",
         "id": "913750",
         "tries": 1,
@@ -83,149 +53,246 @@
         "behind": null,
         "took": true,
         "with": [],
-        "time": "9:51",
-        "was": "11:01",
-        "gain": 70,
+        "time": "9:14",
+        "was": "10:11",
+        "gain": 57,
+        "first": false
+      },
+      {
+        "name": "Jose",
+        "seg": "Pacific Island North",
+        "id": "611821",
+        "tries": 1,
+        "leader": "Abe",
+        "behind": 4,
+        "took": false,
+        "with": [],
+        "time": "8:26",
+        "was": "10:38",
+        "gain": 132,
+        "first": false
+      },
+      {
+        "name": "Jose",
+        "seg": "Pacific Island South",
+        "id": "596560",
+        "tries": 1,
+        "leader": null,
+        "behind": null,
+        "took": true,
+        "with": [],
+        "time": "10:51",
+        "was": "11:56",
+        "gain": 65,
+        "first": false
+      },
+      {
+        "name": "Jose",
+        "seg": "Nyes Place",
+        "id": "609701",
+        "tries": 1,
+        "leader": null,
+        "behind": null,
+        "took": false,
+        "with": [],
+        "time": "10:14",
+        "was": "12:32",
+        "gain": 138,
+        "first": false
+      },
+      {
+        "name": "Jose",
+        "seg": "Back Bay 2 mile TT",
+        "id": "22971497",
+        "tries": 1,
+        "leader": "Abe",
+        "behind": 11,
+        "took": false,
+        "with": [],
+        "time": "4:53",
+        "was": "5:16",
+        "gain": 23,
         "first": false
       },
       {
         "name": "Oscar",
-        "seg": "Back Bay 2 mile TT",
-        "id": "22971497",
+        "seg": "Pacific Island North",
+        "id": "611821",
         "tries": 1,
         "leader": "Abe",
-        "behind": 2,
+        "behind": 67,
         "took": false,
         "with": [],
-        "time": "4:44",
-        "was": "5:04",
-        "gain": 20,
+        "time": "9:29",
+        "was": "9:54",
+        "gain": 25,
         "first": false
       },
       {
-        "name": "Abe",
-        "seg": "Torrey Pines",
-        "id": "3615418",
+        "name": "Oscar",
+        "seg": "Nyes Place",
+        "id": "609701",
         "tries": 1,
         "leader": "Jose",
-        "behind": 48,
+        "behind": 76,
         "took": false,
         "with": [],
-        "time": "7:32",
-        "was": "9:48",
-        "gain": 136,
-        "first": false
-      },
-      {
-        "name": "Abe",
-        "seg": "Back Bay 2 mile TT",
-        "id": "22971497",
-        "tries": 1,
-        "leader": null,
-        "behind": null,
-        "took": true,
-        "with": [],
-        "time": "4:42",
-        "was": "6:00",
-        "gain": 78,
-        "first": false
-      },
-      {
-        "name": "Abe",
-        "seg": "Jeronimoooo!",
-        "id": "13737114",
-        "tries": 3,
-        "leader": null,
-        "behind": null,
-        "took": true,
-        "with": [],
-        "time": "0:43",
-        "was": "0:47",
-        "gain": 4,
-        "first": false
-      },
-      {
-        "name": "Abe",
-        "seg": "Back Bay Climb Out",
-        "id": "3256589",
-        "tries": 1,
-        "leader": "Oscar",
-        "behind": 2,
-        "took": false,
-        "with": [],
-        "time": "1:14",
-        "was": "1:40",
-        "gain": 26,
-        "first": false
-      },
-      {
-        "name": "Ali",
-        "seg": "Torrey Pines",
-        "id": "3615418",
-        "tries": 1,
-        "leader": "Jose",
-        "behind": 97,
-        "took": false,
-        "with": [],
-        "time": "8:21",
-        "was": "9:38",
-        "gain": 77,
-        "first": false
-      },
-      {
-        "name": "Ali",
-        "seg": "Jeronimoooo!",
-        "id": "13737114",
-        "tries": 1,
-        "leader": "Abe",
-        "behind": 13,
-        "took": false,
-        "with": [],
-        "time": "0:56",
-        "was": "1:36",
-        "gain": 40,
-        "first": false
-      },
-      {
-        "name": "Jake",
-        "seg": "Bluebird/Summit",
-        "id": "6140474",
-        "tries": 1,
-        "leader": "Jose",
-        "behind": 57,
-        "took": false,
-        "with": [],
-        "time": "11:09",
+        "time": "11:30",
         "was": null,
         "gain": null,
         "first": true
       },
       {
-        "name": "Randee",
+        "name": "Oscar",
         "seg": "Bluebird/Summit",
         "id": "6140474",
         "tries": 1,
+        "leader": null,
+        "behind": null,
+        "took": true,
+        "with": [],
+        "time": "9:16",
+        "was": "11:22",
+        "gain": 126,
+        "first": false
+      },
+      {
+        "name": "Oscar",
+        "seg": "Temple Hills",
+        "id": "580930",
+        "tries": 1,
+        "leader": null,
+        "behind": null,
+        "took": true,
+        "with": [],
+        "time": "13:11",
+        "was": "18:02",
+        "gain": 291,
+        "first": false
+      },
+      {
+        "name": "Abe",
+        "seg": "Pacific Island North",
+        "id": "611821",
+        "tries": 1,
+        "leader": null,
+        "behind": null,
+        "took": true,
+        "with": [],
+        "time": "8:22",
+        "was": null,
+        "gain": null,
+        "first": true
+      },
+      {
+        "name": "Abe",
+        "seg": "Pacific Island South",
+        "id": "596560",
+        "tries": 1,
         "leader": "Jose",
-        "behind": 70,
+        "behind": 1,
         "took": false,
         "with": [],
-        "time": "11:22",
-        "was": "12:04",
-        "gain": 42,
+        "time": "10:52",
+        "was": "12:33",
+        "gain": 101,
+        "first": false
+      },
+      {
+        "name": "Ali",
+        "seg": "Quail Hill Sprint Climb",
+        "id": "7855869",
+        "tries": 1,
+        "leader": null,
+        "behind": null,
+        "took": true,
+        "with": [
+          "Oscar"
+        ],
+        "time": "2:07",
+        "was": "2:16",
+        "gain": 9,
+        "first": false
+      },
+      {
+        "name": "Ali",
+        "seg": "Pacific Island North",
+        "id": "611821",
+        "tries": 1,
+        "leader": "Abe",
+        "behind": 122,
+        "took": false,
+        "with": [],
+        "time": "10:24",
+        "was": "11:28",
+        "gain": 64,
+        "first": false
+      },
+      {
+        "name": "Ali",
+        "seg": "Pacific Island South",
+        "id": "596560",
+        "tries": 1,
+        "leader": "Jose",
+        "behind": 149,
+        "took": false,
+        "with": [],
+        "time": "13:20",
+        "was": "16:57",
+        "gain": 217,
+        "first": false
+      },
+      {
+        "name": "Ali",
+        "seg": "Back Bay 2 mile TT",
+        "id": "22971497",
+        "tries": 1,
+        "leader": "Abe",
+        "behind": 18,
+        "took": false,
+        "with": [],
+        "time": "5:00",
+        "was": "7:10",
+        "gain": 130,
+        "first": false
+      },
+      {
+        "name": "Jake",
+        "seg": "Irvine Speedway",
+        "id": "25403641",
+        "tries": 1,
+        "leader": "Oscar",
+        "behind": 14,
+        "took": false,
+        "with": [],
+        "time": "1:05",
+        "was": "1:10",
+        "gain": 5,
         "first": false
       }
     ],
     "tried": [
       {
         "name": "Jose",
-        "seg": "Santa Vittoria Dr. bump",
-        "id": "860396",
+        "seg": "Quail Hill Sprint Climb",
+        "id": "7855869",
         "tries": 1,
-        "leader": "Oscar",
-        "behind": 1,
+        "leader": "Ali and Oscar",
+        "behind": 7,
         "took": false,
         "with": [],
-        "best": "1:06"
+        "best": "2:14"
+      },
+      {
+        "name": "Jose",
+        "seg": "Laguna Canyon -LF 2 F",
+        "id": "8410981",
+        "tries": 1,
+        "leader": "Randee",
+        "behind": 6,
+        "took": false,
+        "with": [],
+        "best": "15:02"
       },
       {
         "name": "Jose",
@@ -240,47 +307,25 @@
       },
       {
         "name": "Oscar",
-        "seg": "Torrey Pines",
-        "id": "3615418",
-        "tries": 1,
-        "leader": "Jose",
-        "behind": 22,
+        "seg": "Laguna Canyon -LF 2 F",
+        "id": "8410981",
+        "tries": 2,
+        "leader": "Randee",
+        "behind": 39,
         "took": false,
         "with": [],
-        "best": "7:06"
-      },
-      {
-        "name": "Oscar",
-        "seg": "Jeronimoooo!",
-        "id": "13737114",
-        "tries": 1,
-        "leader": "Abe",
-        "behind": 3,
-        "took": false,
-        "with": [],
-        "best": "0:46"
-      },
-      {
-        "name": "Oscar",
-        "seg": "Back Bay Climb Out",
-        "id": "3256589",
-        "tries": 1,
-        "leader": null,
-        "behind": null,
-        "took": false,
-        "with": [],
-        "best": "1:12"
+        "best": "15:35"
       },
       {
         "name": "Ali",
-        "seg": "Santa Vittoria Dr. bump",
-        "id": "860396",
+        "seg": "Newport Coast Climb",
+        "id": "913750",
         "tries": 1,
-        "leader": "Oscar",
-        "behind": 4,
+        "leader": "Jose",
+        "behind": 107,
         "took": false,
         "with": [],
-        "best": "1:09"
+        "best": "11:01"
       },
       {
         "name": "Ali",
@@ -294,37 +339,37 @@
         "best": "4:24"
       },
       {
-        "name": "Ali",
-        "seg": "Ridgeline Dr - Turtle Rock Dr Stop Sign",
-        "id": "1189771",
+        "name": "Jake",
+        "seg": "Quail Hill Sprint Climb",
+        "id": "7855869",
         "tries": 1,
-        "leader": "Abe and Jose",
-        "behind": 14,
+        "leader": "Ali and Oscar",
+        "behind": 5,
         "took": false,
         "with": [],
-        "best": "5:06"
+        "best": "2:12"
       },
       {
         "name": "Jake",
-        "seg": "Laguna Canyon -LF 2 F",
-        "id": "8410981",
+        "seg": "Newport Coast Climb",
+        "id": "913750",
         "tries": 1,
-        "leader": "Randee",
-        "behind": 7,
+        "leader": "Jose",
+        "behind": 80,
         "took": false,
         "with": [],
-        "best": "15:03"
+        "best": "10:34"
       },
       {
         "name": "Jake",
-        "seg": "Back Bay Climb Out",
-        "id": "3256589",
+        "seg": "Starcrest",
+        "id": "757408",
         "tries": 1,
-        "leader": "Oscar",
-        "behind": 17,
+        "leader": "Jose",
+        "behind": 19,
         "took": false,
         "with": [],
-        "best": "1:29"
+        "best": "4:18"
       },
       {
         "name": "Randee",
@@ -339,14 +384,36 @@
       },
       {
         "name": "Randee",
-        "seg": "Newport Coast Climb",
-        "id": "913750",
+        "seg": "Quail Hill Sprint Climb",
+        "id": "7855869",
         "tries": 1,
-        "leader": "Oscar",
-        "behind": 47,
+        "leader": "Ali and Oscar",
+        "behind": 7,
         "took": false,
         "with": [],
-        "best": "10:38"
+        "best": "2:14"
+      },
+      {
+        "name": "Randee",
+        "seg": "Bluebird/Summit",
+        "id": "6140474",
+        "tries": 1,
+        "leader": "Oscar",
+        "behind": 126,
+        "took": false,
+        "with": [],
+        "best": "11:22"
+      },
+      {
+        "name": "Randee",
+        "seg": "Park Ave",
+        "id": "609924",
+        "tries": 1,
+        "leader": "Jose",
+        "behind": 211,
+        "took": false,
+        "with": [],
+        "best": "16:50"
       },
       {
         "name": "Randee",
@@ -361,14 +428,25 @@
       },
       {
         "name": "Randee",
-        "seg": "Back Bay Climb Out",
-        "id": "3256589",
+        "seg": "Back Bay 2 mile TT",
+        "id": "22971497",
         "tries": 1,
-        "leader": "Oscar",
-        "behind": 3,
+        "leader": "Abe",
+        "behind": 64,
         "took": false,
         "with": [],
-        "best": "1:15"
+        "best": "5:46"
+      },
+      {
+        "name": "Randee",
+        "seg": "Irvine Speedway",
+        "id": "25403641",
+        "tries": 1,
+        "leader": "Oscar",
+        "behind": 19,
+        "took": false,
+        "with": [],
+        "best": "1:10"
       }
     ],
     "power": [],
@@ -380,75 +458,88 @@
     },
     "koms": [
       {
-        "seg": "Newport Coast Climb",
-        "id": "913750",
+        "seg": "Quail Hill Sprint Climb",
+        "id": "7855869",
         "to": [
-          "Oscar"
-        ],
-        "from": [
-          "Abe"
-        ],
-        "with": [],
-        "joint": false,
-        "time": "9:51",
-        "by": 8
-      },
-      {
-        "seg": "Torrey Pines",
-        "id": "3615418",
-        "to": [
-          "Jose"
-        ],
-        "from": [
-          "Oscar"
-        ],
-        "with": [],
-        "joint": false,
-        "time": "6:44",
-        "by": 22
-      },
-      {
-        "seg": "Back Bay 2 mile TT",
-        "id": "22971497",
-        "to": [
-          "Abe"
-        ],
-        "from": [
-          "Oscar"
-        ],
-        "with": [],
-        "joint": false,
-        "time": "4:42",
-        "by": 22
-      },
-      {
-        "seg": "Jeronimoooo!",
-        "id": "13737114",
-        "to": [
-          "Abe"
-        ],
-        "from": [
-          "Jose",
-          "Oscar"
-        ],
-        "with": [],
-        "joint": false,
-        "time": "0:43",
-        "by": 3
-      },
-      {
-        "seg": "Ridgeline Dr - Turtle Rock Dr Stop Sign",
-        "id": "1189771",
-        "to": [
-          "Jose"
+          "Ali"
         ],
         "from": [],
         "with": [
-          "Abe"
+          "Oscar"
         ],
         "joint": true,
-        "time": "4:52",
+        "time": "2:07",
         "by": null
+      },
+      {
+        "seg": "Newport Coast Climb",
+        "id": "913750",
+        "to": [
+          "Jose"
+        ],
+        "from": [
+          "Oscar"
+        ],
+        "with": [],
+        "joint": false,
+        "time": "9:14",
+        "by": 37
+      },
+      {
+        "seg": "Pacific Island North",
+        "id": "611821",
+        "to": [
+          "Abe"
+        ],
+        "from": [
+          "Oscar"
+        ],
+        "with": [],
+        "joint": false,
+        "time": "8:22",
+        "by": 92
+      },
+      {
+        "seg": "Pacific Island South",
+        "id": "596560",
+        "to": [
+          "Jose"
+        ],
+        "from": [
+          "Oscar"
+        ],
+        "with": [],
+        "joint": false,
+        "time": "10:51",
+        "by": 19
+      },
+      {
+        "seg": "Bluebird/Summit",
+        "id": "6140474",
+        "to": [
+          "Oscar"
+        ],
+        "from": [
+          "Jose"
+        ],
+        "with": [],
+        "joint": false,
+        "time": "9:16",
+        "by": 56
+      },
+      {
+        "seg": "Temple Hills",
+        "id": "580930",
+        "to": [
+          "Oscar"
+        ],
+        "from": [
+          "Jose"
+        ],
+        "with": [],
+        "joint": false,
+        "time": "13:11",
+        "by": 7
       }
     ]
   }
