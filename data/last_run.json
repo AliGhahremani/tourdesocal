@@ -7,7 +7,7 @@
       "activities_seen": 0
     },
     "randee": {
-      "activities_seen": 3
+      "activities_seen": 4
     },
     "abe": {
       "activities_seen": 1
@@ -16,15 +16,15 @@
       "activities_seen": 1
     },
     "oscar": {
-      "activities_seen": 4
+      "activities_seen": 1
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-03T18:43:32Z",
-  "reads_this_run": 19,
+  "finished_utc": "2026-12-04T09:53:50Z",
+  "reads_this_run": 17,
   "window_waits": 0,
-  "rate_limit_window": "14/200",
-  "rate_limit_daily": "77/2000",
+  "rate_limit_window": "12/200",
+  "rate_limit_daily": "27/2000",
   "tokens_present": [
     "abe",
     "ali",
@@ -34,13 +34,7 @@
     "randee"
   ],
   "tokens_missing": [],
-  "changes": [
-    "Ali new 2026 best on segment 860396: 1:07",
-    "Abe new 2026 best on segment 860396: 1:04",
-    "Abe new 2026 best on segment 1189771: 4:50",
-    "Abe new 2026 5 min power: 310 W",
-    "Jose new 2026 best on segment 1189771: 4:45"
-  ],
+  "changes": [],
   "backfill_complete": true,
   "daily_spent_on": null
 }
