@@ -1,30 +1,30 @@
 {
   "riders": {
     "ali": {
-      "activities_seen": 1
+      "activities_seen": 0
     },
     "jake": {
-      "activities_seen": 1
+      "activities_seen": 0
     },
     "randee": {
       "activities_seen": 3
     },
     "abe": {
-      "activities_seen": 1
+      "activities_seen": 0
     },
     "jose": {
-      "activities_seen": 2
+      "activities_seen": 1
     },
     "oscar": {
-      "activities_seen": 4
+      "activities_seen": 3
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-08T19:44:14Z",
-  "reads_this_run": 28,
+  "finished_utc": "2026-12-09T04:40:38Z",
+  "reads_this_run": 16,
   "window_waits": 0,
-  "rate_limit_window": "18/200",
-  "rate_limit_daily": "131/2000",
+  "rate_limit_window": "12/200",
+  "rate_limit_daily": "93/2000",
   "tokens_present": [
     "abe",
     "ali",
