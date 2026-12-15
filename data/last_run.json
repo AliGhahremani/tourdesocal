@@ -7,24 +7,24 @@
       "activities_seen": 2
     },
     "randee": {
-      "activities_seen": 3
+      "activities_seen": 4
     },
     "abe": {
-      "activities_seen": 1
+      "activities_seen": 0
     },
     "jose": {
-      "activities_seen": 0
+      "activities_seen": 1
     },
     "oscar": {
       "activities_seen": 1
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-14T23:16:13Z",
-  "reads_this_run": 21,
+  "finished_utc": "2026-12-15T16:58:18Z",
+  "reads_this_run": 20,
   "window_waits": 0,
   "rate_limit_window": "14/200",
-  "rate_limit_daily": "126/2000",
+  "rate_limit_daily": "81/2000",
   "tokens_present": [
     "abe",
     "ali",
