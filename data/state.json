@@ -1,10 +1,10 @@
 {
-  "updated": "Dec 15, 2026 at 8:58 AM",
+  "updated": "Dec 15, 2026 at 11:57 PM",
   "athletes": {
     "ali": {
       "id": 20156041,
       "display": "Ali",
-      "last_epoch": 1797353882,
+      "last_epoch": 1797407851,
       "strava_id": 20156041,
       "season": {
         "2026": {
@@ -481,7 +481,7 @@
     "jake": {
       "id": 2977194,
       "display": "Jake",
-      "last_epoch": 1797353886,
+      "last_epoch": 1797407851,
       "strava_id": 2977194,
       "season": {
         "2026": {
@@ -998,7 +998,7 @@
     "randee": {
       "id": 100854849,
       "display": "Randee",
-      "last_epoch": 1797353890,
+      "last_epoch": 1797407853,
       "strava_id": 100854849,
       "season": {
         "2026": {
@@ -1600,13 +1600,13 @@
     "abe": {
       "id": "abe",
       "display": "Abe",
-      "last_epoch": 1797353895,
+      "last_epoch": 1797407856,
       "strava_id": 17625052,
       "season": {
         "2026": {
-          "dist_m": 6183976.399999996,
-          "elev_m": 55993.6,
-          "rides": 146,
+          "dist_m": 6211434.399999996,
+          "elev_m": 56262.6,
+          "rides": 147,
           "ids": [
             16927121957,
             16930337974,
@@ -1753,7 +1753,8 @@
             21241510540,
             21287533357,
             21293109010,
-            21310612786
+            21310612786,
+            21358440703
           ],
           "bests": {
             "13737114": {
@@ -1995,16 +1996,16 @@
             "1800": 229,
             "3600": 212
           },
-          "time_s": 812307,
-          "vtime_s": 188067,
-          "vrides": 54
+          "time_s": 815941,
+          "vtime_s": 191701,
+          "vrides": 55
         }
       }
     },
     "jose": {
       "id": "jose",
       "display": "Jose",
-      "last_epoch": 1797353895,
+      "last_epoch": 1797407858,
       "strava_id": 106484862,
       "season": {
         "2026": {
@@ -2561,7 +2562,7 @@
     "oscar": {
       "id": 103800251,
       "display": "Oscar",
-      "last_epoch": 1797353897,
+      "last_epoch": 1797407860,
       "strava_id": 103800251,
       "season": {
         "2025": {
