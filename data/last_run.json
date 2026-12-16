@@ -13,18 +13,18 @@
       "activities_seen": 1
     },
     "jose": {
-      "activities_seen": 1
+      "activities_seen": 2
     },
     "oscar": {
       "activities_seen": 0
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-16T07:57:40Z",
-  "reads_this_run": 13,
+  "finished_utc": "2026-12-16T18:50:10Z",
+  "reads_this_run": 14,
   "window_waits": 0,
-  "rate_limit_window": "10/200",
-  "rate_limit_daily": "76/2000",
+  "rate_limit_window": "11/200",
+  "rate_limit_daily": "102/2000",
   "tokens_present": [
     "abe",
     "ali",
