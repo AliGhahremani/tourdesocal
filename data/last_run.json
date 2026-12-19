@@ -4,7 +4,7 @@
       "activities_seen": 0
     },
     "jake": {
-      "activities_seen": 1
+      "activities_seen": 2
     },
     "randee": {
       "activities_seen": 2
@@ -13,18 +13,18 @@
       "activities_seen": 2
     },
     "jose": {
-      "activities_seen": 1
+      "activities_seen": 0
     },
     "oscar": {
       "activities_seen": 0
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-19T14:31:48Z",
-  "reads_this_run": 17,
+  "finished_utc": "2026-12-19T18:44:28Z",
+  "reads_this_run": 18,
   "window_waits": 0,
   "rate_limit_window": "12/200",
-  "rate_limit_daily": "51/2000",
+  "rate_limit_daily": "78/2000",
   "tokens_present": [
     "abe",
     "ali",
