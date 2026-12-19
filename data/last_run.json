@@ -20,11 +20,11 @@
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-18T23:32:11Z",
+  "finished_utc": "2026-12-19T02:33:37Z",
   "reads_this_run": 17,
   "window_waits": 0,
   "rate_limit_window": "12/200",
-  "rate_limit_daily": "173/2000",
+  "rate_limit_daily": "12/2000",
   "tokens_present": [
     "abe",
     "ali",
