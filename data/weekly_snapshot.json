@@ -1,5 +1,5 @@
 {
-  "taken_utc": "2026-12-07T07:01:56Z",
+  "taken_utc": "2026-12-21T04:42:48Z",
   "year": "2026",
   "riders": {
     "Ali": {
@@ -55,7 +55,7 @@
         "8410981": 8,
         "609924": 2,
         "913750": 10,
-        "7855869": 23,
+        "7855869": 24,
         "580930": 1,
         "22971497": 4,
         "3615418": 2,
@@ -70,9 +70,9 @@
         "649404": 10,
         "13737114": 2,
         "3256589": 4,
-        "1189771": 6,
+        "1189771": 7,
         "757408": 5,
-        "860396": 5,
+        "860396": 6,
         "633514": 1
       },
       "power": {
@@ -82,16 +82,16 @@
         "1800": 234,
         "3600": 220
       },
-      "dist_m": 5867454.399999999,
-      "elev_m": 74811.1,
-      "rides": 189,
-      "time_s": 948517,
-      "vtime_s": 148291,
-      "vrides": 56
+      "dist_m": 6051338.8999999985,
+      "elev_m": 77852.1,
+      "rides": 194,
+      "time_s": 982169,
+      "vtime_s": 152834,
+      "vrides": 57
     },
     "Jake": {
       "bests": {
-        "22971497": 326,
+        "22971497": 314,
         "25403641": 65,
         "8410981": 903,
         "609924": 939,
@@ -111,7 +111,7 @@
         "6140474": 669
       },
       "best_dates": {
-        "22971497": "Oct 3, 2026",
+        "22971497": "Dec 13, 2026",
         "25403641": "Nov 26, 2026",
         "8410981": "Oct 17, 2026",
         "609924": "Jan 10, 2026",
@@ -131,8 +131,8 @@
         "6140474": "Nov 21, 2026"
       },
       "attempts": {
-        "22971497": 31,
-        "25403641": 45,
+        "22971497": 33,
+        "25403641": 47,
         "8410981": 13,
         "609924": 1,
         "913750": 15,
@@ -157,12 +157,12 @@
         "1800": 245,
         "3600": 219
       },
-      "dist_m": 5857608.800000001,
-      "elev_m": 50455.0,
-      "rides": 151,
-      "time_s": 748504,
-      "vtime_s": 40318,
-      "vrides": 20
+      "dist_m": 6061449.000000001,
+      "elev_m": 51736.0,
+      "rides": 157,
+      "time_s": 773317,
+      "vtime_s": 49058,
+      "vrides": 23
     },
     "Randee": {
       "bests": {
@@ -183,7 +183,7 @@
         "6140474": 682,
         "2905337": 703,
         "22971497": 346,
-        "757408": 690,
+        "757408": 284,
         "649404": 245,
         "830079": 3382,
         "633514": 472,
@@ -208,7 +208,7 @@
         "6140474": "Nov 21, 2026",
         "2905337": "May 9, 2026",
         "22971497": "May 31, 2026",
-        "757408": "May 31, 2026",
+        "757408": "Dec 12, 2026",
         "649404": "Aug 5, 2026",
         "830079": "Jul 4, 2026",
         "633514": "Nov 15, 2026",
@@ -222,7 +222,7 @@
         "13737114": 8,
         "580930": 3,
         "618874": 7,
-        "25403641": 19,
+        "25403641": 20,
         "7855869": 20,
         "1189771": 6,
         "3615418": 2,
@@ -232,11 +232,11 @@
         "609701": 2,
         "6140474": 4,
         "2905337": 1,
-        "22971497": 3,
-        "757408": 1,
-        "649404": 10,
+        "22971497": 4,
+        "757408": 2,
+        "649404": 12,
         "830079": 1,
-        "633514": 2,
+        "633514": 3,
         "3256589": 15,
         "860396": 2
       },
@@ -247,12 +247,12 @@
         "1800": 216,
         "3600": 203
       },
-      "dist_m": 7816007.8,
-      "elev_m": 82818.29999999999,
-      "rides": 253,
-      "time_s": 1241633,
-      "vtime_s": 41554,
-      "vrides": 16
+      "dist_m": 8265462.5,
+      "elev_m": 89069.29999999999,
+      "rides": 261,
+      "time_s": 1313250,
+      "vtime_s": 48220,
+      "vrides": 17
     },
     "Abe": {
       "bests": {
@@ -262,18 +262,19 @@
         "757408": 241,
         "25403641": 70,
         "22971497": 282,
-        "609924": 906,
+        "609924": 705,
         "649404": 232,
         "7855869": 140,
         "3615418": 452,
         "830079": 2965,
         "2905337": 558,
-        "913750": 599,
+        "913750": 539,
         "8410981": 900,
         "3256589": 74,
         "596560": 652,
         "4905033": 570,
-        "611821": 502
+        "611821": 502,
+        "580930": 716
       },
       "best_dates": {
         "13737114": "Nov 20, 2026",
@@ -282,52 +283,54 @@
         "757408": "Oct 28, 2026",
         "25403641": "Jan 31, 2026",
         "22971497": "Nov 17, 2026",
-        "609924": "Feb 21, 2026",
+        "609924": "Dec 16, 2026",
         "649404": "Aug 19, 2026",
         "7855869": "Sep 3, 2026",
         "3615418": "Nov 21, 2026",
         "830079": "May 23, 2026",
         "2905337": "Jul 18, 2026",
-        "913750": "Aug 22, 2026",
+        "913750": "Dec 11, 2026",
         "8410981": "Oct 17, 2026",
         "3256589": "Nov 17, 2026",
         "596560": "Nov 25, 2026",
         "4905033": "Sep 15, 2026",
-        "611821": "Nov 25, 2026"
+        "611821": "Nov 25, 2026",
+        "580930": "Dec 18, 2026"
       },
       "attempts": {
-        "13737114": 21,
-        "860396": 6,
-        "1189771": 6,
+        "13737114": 25,
+        "860396": 7,
+        "1189771": 7,
         "757408": 7,
         "25403641": 5,
         "22971497": 3,
-        "609924": 1,
+        "609924": 2,
         "649404": 25,
-        "7855869": 4,
+        "7855869": 5,
         "3615418": 2,
         "830079": 1,
         "2905337": 1,
-        "913750": 4,
-        "8410981": 3,
+        "913750": 5,
+        "8410981": 5,
         "3256589": 2,
         "596560": 2,
         "4905033": 1,
-        "611821": 1
+        "611821": 1,
+        "580930": 1
       },
       "power": {
-        "300": 310,
+        "300": 320,
         "600": 288,
         "1200": 251,
         "1800": 229,
         "3600": 212
       },
-      "dist_m": 6070448.499999996,
-      "elev_m": 54796.6,
-      "rides": 143,
-      "time_s": 796295,
-      "vtime_s": 188067,
-      "vrides": 54
+      "dist_m": 6316204.699999996,
+      "elev_m": 57543.6,
+      "rides": 149,
+      "time_s": 830525,
+      "vtime_s": 191701,
+      "vrides": 55
     },
     "Jose": {
       "bests": {
@@ -382,9 +385,9 @@
         "8410981": 11,
         "913750": 9,
         "25403641": 9,
-        "860396": 16,
-        "1189771": 15,
-        "757408": 19,
+        "860396": 17,
+        "1189771": 16,
+        "757408": 20,
         "4905033": 3,
         "611821": 3,
         "633514": 2,
@@ -409,10 +412,10 @@
         "1800": 262,
         "3600": 252
       },
-      "dist_m": 8190612.6000000015,
-      "elev_m": 78441.0,
-      "rides": 173,
-      "time_s": 1058447,
+      "dist_m": 8319351.800000002,
+      "elev_m": 79870.0,
+      "rides": 176,
+      "time_s": 1076642,
       "vtime_s": 3859,
       "vrides": 1
     },
@@ -464,8 +467,8 @@
         "609701": "Nov 28, 2026"
       },
       "attempts": {
-        "22971497": 29,
-        "3256589": 30,
+        "22971497": 30,
+        "3256589": 31,
         "649404": 10,
         "25403641": 5,
         "7855869": 5,
@@ -493,10 +496,10 @@
         "1800": 214,
         "3600": 185
       },
-      "dist_m": 7034084.099999997,
-      "elev_m": 55662.899999999994,
-      "rides": 275,
-      "time_s": 1049512,
+      "dist_m": 7102236.699999997,
+      "elev_m": 56080.899999999994,
+      "rides": 280,
+      "time_s": 1060575,
       "vtime_s": 18496,
       "vrides": 5
     }
@@ -513,24 +516,24 @@
       "ridden": 20
     },
     "Abe": {
-      "sec": 9615,
+      "sec": 8867,
       "pos": 3,
-      "ridden": 16
+      "ridden": 17
     },
     "Ali": {
       "sec": 9894,
       "pos": 4,
       "ridden": 20
     },
-    "Jake": {
-      "sec": 10362,
-      "pos": 5,
-      "ridden": 17
-    },
     "Randee": {
-      "sec": 10633,
-      "pos": 6,
+      "sec": 10227,
+      "pos": 5,
       "ridden": 20
+    },
+    "Jake": {
+      "sec": 10350,
+      "pos": 6,
+      "ridden": 17
     }
   },
   "jerseys": {
@@ -540,6 +543,7 @@
   },
   "assess_seen": {
     "Jose": [
+      "volume",
       "polka",
       "complete",
       "koms",
@@ -547,10 +551,10 @@
       "leader",
       "behind",
       "spread",
-      "lasts",
-      "pace"
+      "lasts"
     ],
     "Ali": [
+      "lasts",
       "no_koms",
       "volume",
       "behind",
@@ -558,10 +562,10 @@
       "complete",
       "ahead",
       "yellow",
-      "fpm",
-      "lasts"
+      "fpm"
     ],
     "Jake": [
+      "never",
       "lasts",
       "yellow",
       "volume",
@@ -569,7 +573,6 @@
       "spread",
       "table",
       "no_koms",
-      "never",
       "behind"
     ],
     "Abe": [
@@ -584,6 +587,7 @@
       "yellow"
     ],
     "Randee": [
+      "behind",
       "lasts",
       "ahead",
       "green",
@@ -591,8 +595,7 @@
       "complete",
       "yellow",
       "spread",
-      "volume",
-      "polka"
+      "volume"
     ],
     "Oscar": [
       "complete",
@@ -608,6 +611,9 @@
   },
   "assess_said": {
     "Jose": [
+      "Abe took Newport Coast Climb off you by 15 seconds this week. You held that one coming in and you do not hold it now.",
+      "Once at Santa Vittoria Dr. bump this week and no improvement. 1:06 still stands, 2 seconds off Abe.",
+      "176 rides and 299 hours. You out-work this field by simply refusing to stop.",
       "You lost Dump Hill to Oscar by 27 seconds. It is 5:54 to get it back.",
       "You went at Santa Vittoria Dr. bump once this week and did not beat your own 1:06, which is still 2 seconds off Abe.",
       "Polka dot sits 14,361 feet away, which is a handful of proper days in the hills.",
@@ -618,12 +624,12 @@
       "You lost Jeronimoooo! to Abe by 3 seconds. It is 0:43 to get it back.",
       "Once at Santa Vittoria Dr. bump this week and no improvement. 1:06 still stands, 1 seconds off Oscar.",
       "Jeronimoooo! is a dead heat now: you and Oscar on 0:46 apiece. Neither of you owns it until one of you goes quicker.",
-      "You went at Quail Hill Sprint Climb once and finished 7 seconds behind Oscar. You did take a personal best out of it. That is close enough to be annoying and close enough to fix.",
-      "All twenty segments ridden this year. Whatever else is true, nobody can say you dodged anything.",
-      "You are fastest on seven segments, and Portola KOM Climb is one of them.",
-      "366 watts for five minutes, top of the board. Nobody here can out-push you over that."
+      "You went at Quail Hill Sprint Climb once and finished 7 seconds behind Oscar. You did take a personal best out of it. That is close enough to be annoying and close enough to fix."
     ],
     "Ali": [
+      "Once at Santa Vittoria Dr. bump this week and no improvement. 1:07 still stands, 3 seconds off Abe.",
+      "114 miles against your own 74 average. Something has got into you and the rest of them should hope it wears off.",
+      "The other side of it: five last places, more time given away than you probably think.",
       "You went at Santa Vittoria Dr. bump once and finished 3 seconds behind Abe. You did take a personal best out of it. That is close enough to be annoying and close enough to fix.",
       "You have ridden twenty segments and you are fastest on exactly one of them.",
       "189 rides this year. The consistency is real even when the results are not.",
@@ -634,12 +640,12 @@
       "That is 158 percent of a normal week for you. Credit where it is due, and a warning to everybody above you.",
       "Polka dot sits 19,955 feet away, which is a handful of proper days in the hills.",
       "Dump Hill once this week, still 1:24 off Jose. You did take a personal best out of it. He has not had to respond yet.",
-      "A complete 2026 card: twenty of twenty. No penalty time anywhere in your total.",
-      "Abe is 2:13 up the road in third. That is one good segment, not a rebuild.",
-      "A 38 mile week from a man who normally turns in 74. The bike was right there.",
-      "Once at Santa Vittoria Dr. bump this week and no improvement. 1:09 still stands, 4 seconds off Oscar."
+      "A complete 2026 card: twenty of twenty. No penalty time anywhere in your total."
     ],
     "Jake": [
+      "You went at Irvine Speedway twice this week and did not beat your own 1:05, which is still 14 seconds off Oscar.",
+      "127 miles against your own 74 average. Something has got into you and the rest of them should hope it wears off.",
+      "Three segments still have no 2026 time against your name. Temple Hills alone is worth 5:41 to you, and it is not going to ride itself.",
       "Once at Quail Hill Sprint Climb this week and no improvement. 2:12 still stands, 5 seconds off Ali and Oscar.",
       "Five segments have you at the bottom of the sheet.",
       "35:05 covers the whole gap to the race lead.",
@@ -650,12 +656,12 @@
       "175 segment attempts across seventeen segments. You are riding the same ground over and over instead of the ground you are missing.",
       "Add up everything you are giving away by not riding the segments you skip and it comes to about 7:05. That is not training, that is paperwork.",
       "A 29 mile week from a man who normally turns in 75. The bike was right there.",
-      "You went at Ridgeline Dr - Turtle Rock Dr Stop Sign once this week and did not beat your own 5:22, which is still 30 seconds off Abe.",
-      "Sixteen segments ridden and not one of them is yours.",
-      "Once at Newport Coast Climb this week and no improvement. 10:34 still stands, 35 seconds off Abe.",
-      "There are four segments you have not ridden this year, and the worst of them is Temple Hills at about 4:25 of free time."
+      "You went at Ridgeline Dr - Turtle Rock Dr Stop Sign once this week and did not beat your own 5:22, which is still 30 seconds off Abe."
     ],
     "Abe": [
+      "You took Newport Coast Climb off Jose by 15 seconds, in 8:59. That segment is yours until somebody comes and gets it.",
+      "Twice at Laguna Canyon -LF 2 F this week and no improvement. 15:00 still stands, 4 seconds off Randee.",
+      "That is 197 percent of a normal week for you. Credit where it is due, and a warning to everybody above you.",
       "You took Santa Vittoria Dr. bump off Oscar by 1 seconds, in 1:04. That segment is yours until somebody comes and gets it.",
       "Once at Starcrest this week and no improvement. 4:01 still stands, 2 seconds off Jose.",
       "Check your mirrors. Ali sits 4:39 back.",
@@ -666,12 +672,12 @@
       "You went at Back Bay Climb Out once and finished 2 seconds behind Oscar. You did take a personal best out of it. That is close enough to be annoying and close enough to fix.",
       "Oscar took Newport Coast Climb off you by 8 seconds this week. You held that one coming in and you do not hold it now.",
       "You went at Jeronimoooo! twice and finished 1 seconds behind Jose and Oscar. You did take a personal best out of it. That is close enough to be annoying and close enough to fix.",
-      "Two segments have you at the bottom of the sheet.",
-      "Add up everything you are giving away by not riding the segments you skip and it comes to about 16:11. That is not training, that is paperwork.",
-      "You went at Starcrest once this week and did not beat your own 4:01, which is still 2 seconds off Jose.",
-      "131 rides and 203 hours in the bank. Nobody is going to accuse you of not turning up."
+      "Two segments have you at the bottom of the sheet."
     ],
     "Randee": [
+      "You went at Portola KOM Climb twice this week and did not beat your own 4:05, which is still 13 seconds off Abe and Jose.",
+      "279 miles against your own 102 average. Something has got into you and the rest of them should hope it wears off.",
+      "Check your mirrors. Jake sits 2:03 back.",
       "You went at Ridgeline Dr - Turtle Rock Dr Stop Sign once this week and did not beat your own 5:30, which is still 45 seconds off Jose.",
       "You are also the slowest man on eight segments, Highlands among them.",
       "You are 4:31 off Jake. With 26 days left that is a gap you close by riding, not by hoping.",
@@ -682,12 +688,12 @@
       "One segment out of twenty ridden has your name on it. One.",
       "All twenty segments ridden this year. Whatever else is true, nobody can say you dodged anything.",
       "Oscar took Back Bay Climb Out off you by 3 seconds this week. You held that one coming in and you do not hold it now.",
-      "Once at Back Bay Climb Out this week and no improvement. 1:15 still stands, 3 seconds off Oscar.",
-      "29:07 covers the whole gap to the race lead.",
-      "You went at Santa Vittoria Dr. bump once this week and did not beat your own 1:14, which is still 9 seconds off Oscar.",
-      "121 segment attempts across twenty segments. You are riding the same ground over and over instead of the ground you are missing."
+      "Once at Back Bay Climb Out this week and no improvement. 1:15 still stands, 3 seconds off Oscar."
     ],
     "Oscar": [
+      "You lost Temple Hills to Abe by 1:15. It is 11:56 to get it back.",
+      "Let us talk about the 42 miles. You average 87 a week. This was 49 percent of a normal you, and nobody made you do that.",
+      "You went at Back Bay 2 mile TT once this week and did not beat your own 4:44, which is still 2 seconds off Abe.",
       "Dump Hill is yours. 5:54, by 27 seconds of Jose, who held it coming into this week.",
       "Abe took Santa Vittoria Dr. bump off you by 1 seconds this week. You held that one coming in and you do not hold it now.",
       "All twenty segments ridden this year. Whatever else is true, nobody can say you dodged anything.",
@@ -698,10 +704,7 @@
       "You went at Back Bay 2 mile TT once and finished 2 seconds behind Abe. You did take a personal best out of it. That is close enough to be annoying and close enough to fix.",
       "Torrey Pines was yours until this week. Jose went 6:44 and it is his problem to defend now, not yours.",
       "You took Back Bay Climb Out off Randee by 3 seconds, in 1:12. That segment is yours until somebody comes and gets it.",
-      "Once at Ridgeline Dr - Turtle Rock Dr Stop Sign this week and no improvement. 4:58 still stands, 6 seconds off Abe.",
-      "117 segment attempts across nineteen segments. You are riding the same ground over and over instead of the ground you are missing.",
-      "Let us talk about the 21 miles. You average 88 a week. This was 24 percent of a normal you, and nobody made you do that.",
-      "28 runs at Back Bay Climb Out and it is still Randee's. At some point that stops being persistence."
+      "Once at Ridgeline Dr - Turtle Rock Dr Stop Sign this week and no improvement. 4:58 still stands, 6 seconds off Abe."
     ]
   },
   "seg_ids": [
