@@ -10,7 +10,7 @@
       "activities_seen": 5
     },
     "abe": {
-      "activities_seen": 1
+      "activities_seen": 0
     },
     "jose": {
       "activities_seen": 1
@@ -20,11 +20,11 @@
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-24T22:43:37Z",
-  "reads_this_run": 15,
+  "finished_utc": "2026-12-25T02:58:23Z",
+  "reads_this_run": 13,
   "window_waits": 0,
-  "rate_limit_window": "11/200",
-  "rate_limit_daily": "153/2000",
+  "rate_limit_window": "10/200",
+  "rate_limit_daily": "10/2000",
   "tokens_present": [
     "abe",
     "ali",
