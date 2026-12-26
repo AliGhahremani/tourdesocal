@@ -7,7 +7,7 @@
       "activities_seen": 1
     },
     "randee": {
-      "activities_seen": 5
+      "activities_seen": 4
     },
     "abe": {
       "activities_seen": 0
@@ -20,11 +20,11 @@
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-26T02:34:46Z",
-  "reads_this_run": 15,
+  "finished_utc": "2026-12-26T09:00:20Z",
+  "reads_this_run": 13,
   "window_waits": 0,
-  "rate_limit_window": "11/200",
-  "rate_limit_daily": "11/2000",
+  "rate_limit_window": "10/200",
+  "rate_limit_daily": "36/2000",
   "tokens_present": [
     "abe",
     "ali",
