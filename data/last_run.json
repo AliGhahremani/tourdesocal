@@ -10,7 +10,7 @@
       "activities_seen": 3
     },
     "abe": {
-      "activities_seen": 0
+      "activities_seen": 1
     },
     "jose": {
       "activities_seen": 0
@@ -20,11 +20,11 @@
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-27T16:53:59Z",
-  "reads_this_run": 12,
+  "finished_utc": "2026-12-27T21:21:10Z",
+  "reads_this_run": 14,
   "window_waits": 0,
-  "rate_limit_window": "9/200",
-  "rate_limit_daily": "73/2000",
+  "rate_limit_window": "10/200",
+  "rate_limit_daily": "163/2000",
   "tokens_present": [
     "abe",
     "ali",
@@ -34,7 +34,10 @@
     "randee"
   ],
   "tokens_missing": [],
-  "changes": [],
+  "changes": [
+    "Abe new 2026 best on segment 609701: 10:29",
+    "Abe new 2026 best on segment 6140474: 8:58"
+  ],
   "backfill_complete": true,
   "daily_spent_on": null
 }
