@@ -1,10 +1,10 @@
 {
-  "updated": "Dec 29, 2026 at 10:42 AM",
+  "updated": "Dec 29, 2026 at 4:21 PM",
   "athletes": {
     "ali": {
       "id": 20156041,
       "display": "Ali",
-      "last_epoch": 1798569740,
+      "last_epoch": 1798590102,
       "strava_id": 20156041,
       "season": {
         "2026": {
@@ -484,7 +484,7 @@
     "jake": {
       "id": 2977194,
       "display": "Jake",
-      "last_epoch": 1798569741,
+      "last_epoch": 1798590104,
       "strava_id": 2977194,
       "season": {
         "2026": {
@@ -1005,7 +1005,7 @@
     "randee": {
       "id": 100854849,
       "display": "Randee",
-      "last_epoch": 1798569742,
+      "last_epoch": 1798590104,
       "strava_id": 100854849,
       "season": {
         "2026": {
@@ -1628,7 +1628,7 @@
     "abe": {
       "id": "abe",
       "display": "Abe",
-      "last_epoch": 1798569748,
+      "last_epoch": 1798590108,
       "strava_id": 17625052,
       "season": {
         "2026": {
@@ -2078,7 +2078,7 @@
     "jose": {
       "id": "jose",
       "display": "Jose",
-      "last_epoch": 1798569752,
+      "last_epoch": 1798590111,
       "strava_id": 106484862,
       "season": {
         "2026": {
@@ -2639,7 +2639,7 @@
     "oscar": {
       "id": 103800251,
       "display": "Oscar",
-      "last_epoch": 1798569756,
+      "last_epoch": 1798590114,
       "strava_id": 103800251,
       "season": {
         "2025": {
