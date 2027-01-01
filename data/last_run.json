@@ -1,7 +1,7 @@
 {
   "riders": {
     "ali": {
-      "activities_seen": 1
+      "activities_seen": 0
     },
     "jake": {
       "activities_seen": 3
@@ -20,11 +20,11 @@
     }
   },
   "notes": [],
-  "finished_utc": "2026-12-31T23:24:57Z",
+  "finished_utc": "2027-01-01T03:58:08Z",
   "reads_this_run": 19,
   "window_waits": 0,
   "rate_limit_window": "13/200",
-  "rate_limit_daily": "166/2000",
+  "rate_limit_daily": "13/2000",
   "tokens_present": [
     "abe",
     "ali",

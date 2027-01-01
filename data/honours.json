@@ -1,4 +1,46 @@
 {
   "note": "Past season winners. Appended automatically by scripts/update.py the first time it runs in a new year. Hand editing is fine too.",
-  "seasons": []
+  "seasons": [
+    {
+      "year": "2026",
+      "yellow": {
+        "name": "Abe",
+        "total": "2:13:13"
+      },
+      "polka": {
+        "name": "Randee",
+        "feet": 303331
+      },
+      "green": {
+        "name": "Randee",
+        "miles": 5481.2
+      },
+      "gc": [
+        {
+          "name": "Abe",
+          "total": "2:13:13"
+        },
+        {
+          "name": "Jose",
+          "total": "2:17:37"
+        },
+        {
+          "name": "Oscar",
+          "total": "2:22:12"
+        },
+        {
+          "name": "Ali",
+          "total": "2:44:54"
+        },
+        {
+          "name": "Randee",
+          "total": "2:50:27"
+        },
+        {
+          "name": "Jake",
+          "total": "2:52:30"
+        }
+      ]
+    }
+  ]
 }
