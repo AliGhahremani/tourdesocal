@@ -1,10 +1,10 @@
 {
-  "updated": "Jan 1, 2027 at 12:23 PM",
+  "updated": "Jan 1, 2027 at 5:31 PM",
   "athletes": {
     "ali": {
       "id": 20156041,
       "display": "Ali",
-      "last_epoch": 1798835006,
+      "last_epoch": 1798853455,
       "strava_id": 20156041,
       "season": {
         "2026": {
@@ -484,7 +484,7 @@
     "jake": {
       "id": 2977194,
       "display": "Jake",
-      "last_epoch": 1798835006,
+      "last_epoch": 1798853456,
       "strava_id": 2977194,
       "season": {
         "2026": {
@@ -1008,7 +1008,7 @@
     "randee": {
       "id": 100854849,
       "display": "Randee",
-      "last_epoch": 1798835011,
+      "last_epoch": 1798853460,
       "strava_id": 100854849,
       "season": {
         "2026": {
@@ -1633,7 +1633,7 @@
     "abe": {
       "id": "abe",
       "display": "Abe",
-      "last_epoch": 1798835014,
+      "last_epoch": 1798853463,
       "strava_id": 17625052,
       "season": {
         "2026": {
@@ -2078,13 +2078,33 @@
           "time_s": 852813,
           "vtime_s": 197027,
           "vrides": 57
+        },
+        "2027": {
+          "dist_m": 19585.9,
+          "elev_m": 18.0,
+          "rides": 1,
+          "ids": [
+            21550531719
+          ],
+          "bests": {},
+          "attempts": {},
+          "eff_ids": [],
+          "power": {
+            "300": 132,
+            "600": 132,
+            "1200": 132,
+            "1800": 132
+          },
+          "time_s": 2435,
+          "vtime_s": 2435,
+          "vrides": 1
         }
       }
     },
     "jose": {
       "id": "jose",
       "display": "Jose",
-      "last_epoch": 1798835016,
+      "last_epoch": 1798853467,
       "strava_id": 106484862,
       "season": {
         "2026": {
@@ -2645,7 +2665,7 @@
     "oscar": {
       "id": 103800251,
       "display": "Oscar",
-      "last_epoch": 1798835018,
+      "last_epoch": 1798853467,
       "strava_id": 103800251,
       "season": {
         "2025": {
