@@ -4,10 +4,10 @@
       "activities_seen": 0
     },
     "jake": {
-      "activities_seen": 3
+      "activities_seen": 4
     },
     "randee": {
-      "activities_seen": 3
+      "activities_seen": 2
     },
     "abe": {
       "activities_seen": 2
@@ -20,11 +20,11 @@
     }
   },
   "notes": [],
-  "finished_utc": "2027-01-02T01:31:07Z",
-  "reads_this_run": 20,
+  "finished_utc": "2027-01-02T08:23:17Z",
+  "reads_this_run": 22,
   "window_waits": 0,
-  "rate_limit_window": "13/200",
-  "rate_limit_daily": "13/2000",
+  "rate_limit_window": "14/200",
+  "rate_limit_daily": "42/2000",
   "tokens_present": [
     "abe",
     "ali",
@@ -35,10 +35,10 @@
   ],
   "tokens_missing": [],
   "changes": [
-    "Abe new 2027 5 min power: 132 W",
-    "Abe new 2027 10 min power: 132 W",
-    "Abe new 2027 20 min power: 132 W",
-    "Abe new 2027 30 min power: 132 W"
+    "Jake new 2027 5 min power: 190 W",
+    "Jake new 2027 10 min power: 189 W",
+    "Jake new 2027 20 min power: 178 W",
+    "Jake new 2027 30 min power: 169 W"
   ],
   "backfill_complete": true,
   "daily_spent_on": null
